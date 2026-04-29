@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORION | Research Detail</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="../assets/images/orion-symbol-transparent.png">
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/research-page.css">
+    <link rel="stylesheet" href="../css/canvas.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <header class="glass-nav">
+        <nav class="container">
+            <div class="logo-container">
+                <a href="../index.html" class="logo-link">
+                    <div class="logo">
+                        <span class="logo-text">ORION</span>
+                    </div>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container detail-container">
+        <a href="../index.html" class="back-link">← Back to Discover</a>
+
+        <div id="detail-loader" class="glass-card" style="padding: 4rem; text-align: center;">
+            <div class="spinner" style="margin: 0 auto 1rem;"></div>
+            <p>Accessing Journal Archives...</p>
+        </div>
+
+        <div id="detail-content" class="hidden" style="opacity: 0; transition: opacity 0.5s ease;">
+            <header class="detail-header">
+                <span id="res-category" class="badge">Category</span>
+                <h1 id="res-title">Research Title</h1>
+                <div id="res-author" class="author-meta">Author Name</div>
+            </header>
+
+            <div class="detail-grid">
+                <div class="content-section">
+                    <div class="abstract-box glass-card">
+                        <h2>Key Insight</h2>
+                        <p id="res-insight">Insight summary goes here...</p>
+                    </div>
+
+                    <div class="full-content">
+                        <p id="res-fulltext" class="main-text">Full text loading...</p>
+                    </div>
+                </div>
+
+                <aside class="sidebar-section">
+                    <div class="viz-wrapper">
+                        <div id="viz-container" class="placeholder-area viz-placeholder-large">
+                            <div class="placeholder-content">
+                                <div class="spinner"></div>
+                                <p>Interactive Lab [MOCKUP]</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="action-card glass-card">
+                        <h3>Scientific DOI</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Access the original peer-reviewed publication.</p>
+                        <a id="res-doi" href="#" target="_blank" class="primary-btn" style="width: 100%;">View Full Draft</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript Dependencies -->
+    <script src="../js/canvas.js"></script>
+    <script src="../js/detail-ui.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.initBackgroundPaths) window.initBackgroundPaths();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+    "id": "newton-gravitation",
+    "title": "Philosophiæ Naturalis Principia Mathematica: Universal Gravitation",
+    "authors": "Sir Isaac Newton (1643–1727)",
+    "domain": "Classical Mechanics",
+    "archive_link": "https://archive.org/details/principiamathema00newt",
+    "content": [
+        "Philosophiæ Naturalis Principia Mathematica (1687), karya monumental Isaac Newton, merupakan salah satu buku paling berpengaruh dalam sejarah sains. Di dalamnya, Newton merumuskan tiga hukum gerak dan Hukum Gravitasi Universal yang menyatakan bahwa setiap partikel bermassa di alam semesta menarik setiap partikel lain dengan gaya yang berbanding lurus dengan hasil kali massa keduanya dan berbanding terbalik dengan kuadrat jarak antara pusatnya: F = G(m₁m₂)/r².",
+        "Keberhasilan terbesar hukum gravitasi Newton adalah kemampuannya menyatukan fenomena terestrial dan celestial di bawah satu kerangka matematis tunggal. Apel yang jatuh dari pohon dan Bulan yang mengorbit Bumi — keduanya tunduk pada gaya gravitasi yang identik. Newton mendemonstrasikan bahwa hukum Kepler tentang gerak planet adalah konsekuensi langsung dari gaya gravitasi bermassa yang mengikuti hukum kuadrat terbalik.",
+        "Dalam Principia, Newton juga memperkenalkan kalkulus infinitesimal sebagai alat matematis untuk menyelesaikan masalah gerak dan gravitasi — meskipun ia menyajikannya dalam bentuk geometris klasik untuk menghindari kontroversi tentang metode baru ini. Konsep limit, turunan, dan integral yang ia kembangkan secara paralel dengan Leibniz menjadi bahasa universal fisika teoritis.",
+        "Konstanta gravitasi G yang muncul dalam hukum Newton baru berhasil diukur secara eksperimental oleh Henry Cavendish pada 1798, lebih dari satu abad setelah Principia diterbitkan. Menggunakan neraca torsi, Cavendish mengukur gaya tarik gravitasi antara bola-bola timah, dan dari pengukuran tersebut berhasil menghitung massa Bumi — sebuah pencapaian yang Newton sendiri hanya bisa impikan.",
+        "Hukum gravitasi Newton terbukti sangat akurat untuk hampir seluruh fenomena makroskopis: prediksi orbit planet, perhitungan pasang-surut laut, desain trajektori wahana antariksa, dan bahkan penemuan planet Neptunus pada 1846 berdasarkan prediksi matematis perturbasi orbit Uranus. Keakuratan teori ini bertahan selama lebih dari dua abad tanpa koreksi signifikan.",
+        "Keterbatasan hukum gravitasi Newton baru terungkap pada awal abad ke-20 ketika teori Relativitas Umum Einstein menunjukkan bahwa gravitasi bukan gaya melainkan kelengkungan ruang-waktu. Namun, untuk kecepatan jauh di bawah cahaya dan medan gravitasi lemah, mekanika Newton tetap memberikan aproksimasi yang sangat akurat dan secara praktis masih digunakan secara universal dalam rekayasa, navigasi, dan eksplorasi antariksa."
+    ],
+    "playground_config": {
+        "type": "mechanical_lab",
+        "simulator": "TYPE_C",
+        "initial_variables": {
+            "mass_planet": 5.972,
+            "mass_satellite": 1.0,
+            "orbital_radius": 200,
+            "gravity_constant": 6.674
+        },
+        "hud_messages": [
+            "Newtonian Gravitation Lab Active",
+            "Adjust orbital parameters",
+            "Observe gravitational dynamics"
+        ]
+    }
+}

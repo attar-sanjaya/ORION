@@ -1,0 +1,30 @@
+{
+    "id": "watson-crick-dna",
+    "title": "Molecular Structure of Nucleic Acids: DNA Double Helix",
+    "authors": "James D. Watson & Francis H.C. Crick (1953)",
+    "domain": "Molecular Biology",
+    "doi_url": "https://doi.org/10.1038/171737a0",
+    "content": [
+        "Pada 25 April 1953, jurnal Nature mempublikasikan makalah satu halaman yang mengubah seluruh biologi: 'Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid' oleh James Watson dan Francis Crick. Dengan kalimat pembuka yang legendaris — 'We wish to suggest a structure for the salt of deoxyribose nucleic acid (D.N.A.). This structure has novel features which are of considerable biological interest.' — mereka mengungkap arsitektur molekuler yang menyimpan cetak biru seluruh kehidupan.",
+        "Struktur DNA yang mereka usulkan adalah heliks ganda (double helix): dua untai polinukleotida yang saling melilit membentuk spiral tangan kanan, dihubungkan oleh pasangan basa nitrogen melalui ikatan hidrogen. Adenin (A) selalu berpasangan dengan Timin (T), dan Guanin (G) selalu berpasangan dengan Sitosin (C) — aturan pasangan basa komplementer yang dikenal sebagai Chargaff's rules.",
+        "Penemuan ini dimungkinkan oleh konvergensi tiga sumber data krusial: data difraksi sinar-X berkualitas tinggi dari Rosalind Franklin (Photo 51) yang menunjukkan pola helikal, aturan komposisi basa dari Erwin Chargaff, dan teknik pemodelan molekuler tiga dimensi menggunakan model fisik logam dan kawat. Watson dan Crick mengintegrasikan semua data ini menjadi model yang konsisten secara stereokimia dan energetik.",
+        "Implikasi biologis struktur heliks ganda bersifat self-evident — dan Watson-Crick sendiri menuliskan hal ini dengan understatement yang elegan: 'It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material.' Komplementaritas pasangan basa berarti bahwa setiap untai mengandung informasi untuk merekonstruksi untai lawannya — mekanisme dasar replikasi DNA.",
+        "Penemuan struktur DNA memicu revolusi biologi molekuler yang menghasilkan: pemecahan kode genetik (triplet codon, 1961), teknologi DNA rekombinan (1973), Polymerase Chain Reaction/PCR (1983), Human Genome Project (2003), dan teknologi CRISPR gene editing (2012). Seluruh edifice bioteknologi modern — dari forensik DNA hingga terapi gen — berdiri di atas fondasi struktural yang diungkap Watson dan Crick.",
+        "Kontribusi krusial Rosalind Franklin, yang data difraksi sinar-X-nya (Photo 51) menjadi bukti eksperimental paling penting untuk model heliks ganda, baru diakui secara luas setelah kematiannya pada 1958. Kisah penemuan DNA menjadi studi kasus tentang kompleksitas kolaborasi ilmiah, etika penggunaan data, dan politik gender dalam sains — sekaligus simbol kekuatan pendekatan interdisipliner dalam memecahkan misteri fundamental kehidupan."
+    ],
+    "playground_config": {
+        "type": "molecular_sim",
+        "simulator": "TYPE_B",
+        "initial_variables": {
+            "helix_rotation": 0,
+            "base_pair_highlight": 0,
+            "zoom_level": 1.0,
+            "replication_speed": 0
+        },
+        "hud_messages": [
+            "DNA Helix Viewer Active",
+            "Rotate and zoom the structure",
+            "Observe base pair complementarity"
+        ]
+    }
+}

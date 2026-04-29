@@ -1,0 +1,30 @@
+{
+    "id": "graphene-material",
+    "title": "Electric Field Effect in Atomically Thin Carbon Films: Graphene",
+    "authors": "Andre K. Geim & Konstantin S. Novoselov (2004)",
+    "domain": "Material Science",
+    "doi_url": "https://doi.org/10.1126/science.1102896",
+    "content": [
+        "Pada 2004, Andre Geim dan Konstantin Novoselov dari University of Manchester berhasil mengisolasi dan mengkarakterisasi graphene — lembaran karbon setebal satu atom yang tersusun dalam kisi heksagonal seperti sarang lebah. Penemuan ini, yang menghasilkan Nobel Fisika 2010, dilakukan dengan metode yang mengejutkan sederhana: mereka menggunakan selotip biasa untuk mengupas lapisan demi lapisan dari kristal grafit hingga mendapatkan lembaran karbon satu atom.",
+        "Properti fisika graphene sangat luar biasa dan sering digambarkan sebagai 'material ajaib': ia adalah material terkuat yang pernah diukur (modulus Young ~1 TPa, 200 kali lebih kuat dari baja), konduktor listrik terbaik pada suhu ruangan (mobilitas elektron 200,000 cm²/V·s, 100x lebih baik dari silikon), konduktor termal terbaik (5000 W/m·K), dan transparan secara optis (menyerap hanya 2.3% cahaya tampak).",
+        "Keunggulan elektronik graphene berasal dari struktur pita energinya yang unik: elektron dalam graphene berperilaku sebagai fermion Dirac massless — bergerak dengan kecepatan efektif konstan (~c/300) seperti partikel relativistik. Band gap nol dengan titik Dirac linear ini menciptakan mobilitas elektron ultra-tinggi yang memungkinkan transistor graphene beroperasi pada frekuensi terahertz, jauh melampaui batas silikon.",
+        "Aplikasi potensial graphene mencakup hampir setiap sektor teknologi: elektronik fleksibel dan transparan (layar sentuh, OLED), baterai dan superkapasitor dengan kapasitas ultra-tinggi, membran desalinasi untuk purifikasi air, sensor biokimia ultra-sensitif, pelapis anti-korosi, material komposit ultra-ringan untuk aerospace, dan bahkan solar cells dengan efisiensi yang melampaui batas teoritis silikon.",
+        "Tantangan utama dalam komersialisasi graphene adalah produksi skala industri dengan kualitas konsisten. Meskipun metode scotch-tape menghasilkan graphene berkualitas tinggi, ia tidak scalable. Teknik Chemical Vapor Deposition (CVD), liquid-phase exfoliation, dan epitaxial growth telah dikembangkan untuk produksi massal, namun trade-off antara kualitas, skala, dan biaya masih menjadi hambatan utama.",
+        "Riset graphene terus berkembang pesat: graphene oxide untuk aplikasi biomedis, graphene aerogel sebagai material terisolasi termal terbaik, heterostructures van der Waals (menumpuk berbagai material 2D untuk menciptakan properti elektronik baru), dan magic-angle twisted bilayer graphene yang menunjukkan superkonduktivitas pada sudut rotasi spesifik (1.1°). Material satu atom ini telah membuka seluruh bidang baru dalam fisika material dua dimensi."
+    ],
+    "playground_config": {
+        "type": "material_sim",
+        "simulator": "TYPE_D",
+        "initial_variables": {
+            "layer_count": 1,
+            "electric_field": 0,
+            "temperature": 300,
+            "strain_percent": 0
+        },
+        "hud_messages": [
+            "Graphene Property Lab Active",
+            "Adjust material parameters",
+            "Observe electronic band structure"
+        ]
+    }
+}

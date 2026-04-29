@@ -1,0 +1,30 @@
+{
+    "id": "hawking-radiation",
+    "title": "Particle Creation by Black Holes: Hawking Radiation",
+    "authors": "Stephen William Hawking (1942–2018)",
+    "domain": "Theoretical Physics",
+    "doi_url": "https://doi.org/10.1007/BF02345020",
+    "content": [
+        "Pada 1974, Stephen Hawking mempublikasikan salah satu makalah fisika teoritis paling mengejutkan dalam sejarah: 'Particle Creation by Black Holes' dalam jurnal Communications in Mathematical Physics. Di dalamnya, ia membuktikan secara matematis bahwa lubang hitam tidaklah benar-benar hitam — mereka memancarkan radiasi termal yang kini dikenal sebagai Hawking Radiation, dan secara perlahan kehilangan massa hingga akhirnya menguap sepenuhnya.",
+        "Mekanisme Hawking Radiation berakar pada mekanika kuantum: ruang hampa (vacuum) bukanlah benar-benar kosong, melainkan dipenuhi oleh pasangan partikel-antipartikel virtual yang terus-menerus tercipta dan saling memusnahkan. Di dekat event horizon lubang hitam, salah satu partikel dari pasangan tersebut dapat tertangkap di balik event horizon sementara partikel pasangannya meloloskan diri ke luar — terdeteksi sebagai radiasi yang tampaknya dipancarkan oleh lubang hitam.",
+        "Temperatur Hawking dari lubang hitam berbanding terbalik dengan massanya: T = ℏc³/(8πGMkB). Lubang hitam stellar bermassa beberapa matahari memiliki temperatur Hawking yang sangat kecil (sekitar 10⁻⁸ Kelvin — jauh lebih dingin dari radiasi kosmik latar belakang), sehingga efeknya praktis tak terdeteksi. Namun, lubang hitam primordial yang sangat kecil secara teoretis akan memancarkan radiasi yang sangat panas dan menguap secara eksplosif.",
+        "Penemuan Hawking menciptakan paradoks informasi lubang hitam yang menjadi salah satu masalah terbesar dalam fisika teoritis kontemporer. Jika lubang hitam menguap sepenuhnya menjadi radiasi termal acak, maka informasi kuantum tentang materi yang pernah jatuh ke dalamnya akan hilang — melanggar prinsip unitaritas mekanika kuantum. Paradoks ini tetap belum terselesaikan secara definitif meskipun proposal seperti complementarity dan firewall telah diajukan.",
+        "Signifikansi konseptual Hawking Radiation melampaui astrofisika: ia merupakan salah satu dari sedikit hasil yang menggabungkan tiga pilar fisika fundamental — relativitas umum, mekanika kuantum, dan termodinamika — dalam satu kerangka koheren. Hubungan antara entropi lubang hitam (formula Bekenstein-Hawking) dan luas event horizon mengisyaratkan koneksi mendalam antara gravitasi, informasi, dan termodinamika yang mungkin menjadi kunci menuju teori gravitasi kuantum.",
+        "Meskipun Hawking Radiation belum pernah diamati secara langsung (radiasi dari lubang hitam astrofisik terlalu lemah untuk dideteksi), analog Hawking Radiation telah berhasil diobservasi dalam sistem laboratorium seperti fluida supersonik dan sirkuit superkonduktor. Stephen Hawking sendiri menganggap penemuan ini sebagai kontribusi terpentingnya, menyatakan bahwa ia membuktikan bahwa 'lubang hitam tidaklah begitu hitam seperti yang digambarkan'."
+    ],
+    "playground_config": {
+        "type": "spacetime_sim",
+        "simulator": "TYPE_A",
+        "initial_variables": {
+            "black_hole_mass": 5.0,
+            "hawking_temperature": 0,
+            "evaporation_rate": 0,
+            "time_scale": 1
+        },
+        "hud_messages": [
+            "Hawking Radiation Lab Active",
+            "Adjust black hole mass",
+            "Observe quantum particle emission"
+        ]
+    }
+}

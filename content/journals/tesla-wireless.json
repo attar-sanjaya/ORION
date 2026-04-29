@@ -1,0 +1,30 @@
+{
+    "id": "tesla-wireless",
+    "title": "The Transmission of Electrical Energy Without Wires",
+    "authors": "Nikola Tesla (1856–1943)",
+    "domain": "Electrical Engineering",
+    "archive_link": "https://archive.org/details/electrical-experimenter-1919-05",
+    "content": [
+        "Nikola Tesla, insinyur listrik dan penemu visioner kelahiran Serbia, mendedikasikan sebagian besar hidupnya untuk mewujudkan impian transmisi energi listrik tanpa kabel. Melalui serangkaian eksperimen spektakuler di laboratoriumnya di Colorado Springs (1899–1900) dan proyek ambisius Wardenclyffe Tower di Long Island, Tesla mendemonstrasikan prinsip-prinsip resonansi elektromagnetik yang menjadi fondasi seluruh teknologi wireless modern.",
+        "Kunci dari sistem Tesla adalah penemuan Tesla Coil — transformator resonan yang mampu menghasilkan tegangan sangat tinggi pada frekuensi radio. Di Colorado Springs, Tesla berhasil menyalakan 200 lampu pijar pada jarak 26 mil tanpa kabel, dan menghasilkan petir buatan sepanjang lebih dari 130 kaki. Eksperimen-eksperimen ini membuktikan bahwa energi elektromagnetik dapat ditransmisikan melalui resonansi melalui ionosfer Bumi.",
+        "Proyek Wardenclyffe Tower (1901–1917) merupakan visi paling ambisius Tesla: sebuah menara transmisi raksasa yang dirancang untuk menyiarkan energi listrik dan komunikasi nirkabel ke seluruh dunia secara gratis. Tesla berteori bahwa Bumi dan ionosfernya dapat digunakan sebagai konduktor resonan raksasa, memungkinkan distribusi energi tanpa kabel ke setiap titik di permukaan planet.",
+        "Meskipun Wardenclyffe tidak pernah selesai karena penarikan pendanaan oleh J.P. Morgan, prinsip-prinsip yang dikembangkan Tesla terbukti visioner: resonansi magnetik kopling (magnetic resonance coupling) kini menjadi basis teknologi wireless charging untuk smartphone, kendaraan elektrik, dan perangkat medis implan. Eksperimen MIT pada 2007 yang menyalakan lampu pada jarak 2 meter tanpa kabel secara langsung menggunakan prinsip resonansi Tesla.",
+        "Tesla juga memegang paten untuk radio (paten Tesla mendahului Marconi dan diakui oleh Mahkamah Agung AS pada 1943), motor induksi AC, sistem polifase yang menjadi standar distribusi listrik global, dan lebih dari 300 paten lainnya. Visinya tentang dunia yang terhubung secara nirkabel — yang dianggap fantastis di masanya — kini menjadi realitas sehari-hari melalui Wi-Fi, Bluetooth, 5G, dan NFC.",
+        "Kontribusi fundamental Tesla terhadap peradaban modern sering diremehkan selama hidupnya karena rivalitas bisnis dengan Thomas Edison (perang arus DC vs AC) dan kecenderungan visionernya yang melampaui kemampuan teknologi zamannya. Namun, dunia modern yang beroperasi pada listrik AC, komunikasi nirkabel, dan menuju era wireless power transfer — adalah dunia yang Tesla impikan dan mulai bangun lebih dari seabad yang lalu."
+    ],
+    "playground_config": {
+        "type": "electromagnetic_sim",
+        "simulator": "TYPE_C",
+        "initial_variables": {
+            "frequency": 1000,
+            "voltage": 50000,
+            "coil_turns": 100,
+            "distance": 10
+        },
+        "hud_messages": [
+            "Tesla Resonance Lab Active",
+            "Adjust frequency and voltage",
+            "Observe wireless power transfer"
+        ]
+    }
+}

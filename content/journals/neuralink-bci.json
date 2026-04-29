@@ -1,0 +1,30 @@
+{
+    "id": "neuralink-bci",
+    "title": "An Integrated Brain-Machine Interface Platform: Neuralink",
+    "authors": "Elon Musk & Neuralink Team (2019)",
+    "domain": "Neuroscience",
+    "doi_url": "https://doi.org/10.1088/1741-2552/ab7f3a",
+    "content": [
+        "Neuralink, perusahaan neurotechnology yang didirikan oleh Elon Musk pada 2016, mengembangkan antarmuka otak-mesin (Brain-Machine Interface/BMI) generasi berikutnya dengan ambisi mengubah cara manusia berinteraksi dengan komputer dan bahkan mengatasi keterbatasan neurologis. Pada 2019, Neuralink mempresentasikan platform BMI terintegrasi yang menampilkan robot bedah mikro presisi tinggi dan chip neural berukuran koin yang disebut 'The Link'.",
+        "Sistem Neuralink terdiri dari tiga komponen revolusioner: pertama, probe ultra-tipis (4-6 mikrometer lebar, lebih tipis dari rambut manusia) yang berisi hingga 1024 elektroda per array, mampu merekam aktivitas neuron individual (single-unit recording) dengan resolusi spasial dan temporal yang belum pernah dicapai oleh BMI sebelumnya; kedua, chip N1 yang mengintegrasikan amplifier, digitizer, dan transmitter nirkabel dalam satu paket berukuran 23mm x 8mm; ketiga, robot bedah otomatis yang mampu menanamkan thread secara presisi sambil menghindari pembuluh darah.",
+        "Pada Januari 2024, Neuralink melakukan implantasi pertama pada manusia — seorang pasien quadriplegic bernama Noland Arbaugh — yang kemudian berhasil mengontrol kursor komputer, bermain video game, dan browsing internet menggunakan sinyal otak langsung tanpa perantara fisik apapun. Pencapaian ini menandai tonggak bersejarah dalam sejarah neurotechnology.",
+        "Potensi terapeutik BMI mencakup: pemulihan fungsi motorik untuk pasien kelumpuhan (ALS, cedera tulang belakang), restorasi penglihatan melalui stimulasi korteks visual, pengobatan gangguan neurologis (epilepsi, Parkinson, depresi), dan bahkan augmentasi kognitif. Visi jangka panjang Neuralink adalah menciptakan 'symbiosis manusia-AI' yang memungkinkan komunikasi bandwidth tinggi antara otak biologis dan kecerdasan buatan.",
+        "Tantangan fundamental BMI meliputi: biokompatibilitas jangka panjang (respons imun terhadap implan asing), stabilitas sinyal selama bertahun-tahun (elektroda dapat bermigrasi atau terdegradasi), keamanan siber (potensi hacking terhadap implan neural), dan pertanyaan etis mendalam tentang privasi kognitif, augmentasi manusia, dan definisi identitas diri dalam era teknologi neural.",
+        "Kompetisi dalam bidang BMI semakin intensif: Synchron (endovascular BMI tanpa pembedahan otak terbuka), BrainGate (BMI riset akademis yang telah berjalan sejak 2004), dan Blackrock Neurotech (array Utah yang telah menjadi standar riset). Namun, visi Neuralink tentang BMI consumer-grade yang aman, miniatur, dan high-bandwidth — meskipun masih bertahun-tahun dari realisasi — berpotensi mengubah definisi interaksi manusia-teknologi secara fundamental."
+    ],
+    "playground_config": {
+        "type": "neural_sim",
+        "simulator": "TYPE_D",
+        "initial_variables": {
+            "electrode_count": 1024,
+            "signal_noise_ratio": 10,
+            "bandwidth": 100,
+            "neural_firing_rate": 20
+        },
+        "hud_messages": [
+            "Neural Interface Lab Active",
+            "Adjust electrode parameters",
+            "Observe brain signal decoding"
+        ]
+    }
+}

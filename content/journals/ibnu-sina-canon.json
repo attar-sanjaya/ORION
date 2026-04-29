@@ -1,0 +1,30 @@
+{
+    "id": "ibnu-sina-canon",
+    "title": "Al-Qanun fi al-Tibb (The Canon of Medicine)",
+    "authors": "Abu Ali al-Husayn ibn Abd Allah ibn Sina (c. 980–1037)",
+    "domain": "Medicine",
+    "archive_link": "https://archive.org/details/AvicennaCanonOfMedicine",
+    "content": [
+        "Al-Qanun fi al-Tibb (Canon Medicinae), yang ditulis oleh Ibnu Sina — dikenal di Barat sebagai Avicenna — merupakan ensiklopedia medis paling komprehensif dan berpengaruh dalam sejarah kedokteran. Terdiri dari lima buku besar yang mencakup prinsip umum kedokteran, farmakologi sederhana (materia medica), patologi organ-spesifik, penyakit sistemik, dan formulasi obat majemuk, Canon menjadi buku teks standar di seluruh fakultas kedokteran Eropa dan dunia Islam selama lebih dari 600 tahun.",
+        "Dalam Buku I, Ibnu Sina menyusun kerangka teoretis kedokteran berdasarkan teori humoral yang telah ia kembangkan jauh melampaui formulasi asli Galen. Ia memperkenalkan konsep karantina untuk mencegah penyebaran penyakit menular, membedakan mediastinitis dari pleuritis, mengenali sifat menular tuberkulosis, dan mendeskripsikan meningitis serta berbagai kondisi neurologis dengan ketepatan klinis yang menakjubkan untuk masanya.",
+        "Buku II dari Canon berisi katalog lebih dari 800 obat-obatan sederhana (simplicia) beserta sifat farmakologis, efek terapeutik, dan kontraindikasi masing-masing. Ibnu Sina merumuskan tujuh aturan pengujian obat yang secara mengejutkan menyerupai prinsip uji klinis modern: obat harus diuji pada penyakit sederhana terlebih dahulu, diamati efeknya pada berbagai konstitusi tubuh, dan hasilnya harus konsisten dan dapat direproduksi.",
+        "Salah satu kontribusi paling visioner Ibnu Sina adalah pengenalan konsep bahwa penyakit dapat disebabkan oleh organisme mikroskopis yang tak terlihat mata telanjang — ia menyebutnya 'benih penyakit' yang menyebar melalui air dan tanah. Hipotesis ini mendahului teori kuman penyakit Louis Pasteur dan Robert Koch hampir 800 tahun, meskipun tanpa dukungan teknologi mikroskopi.",
+        "Dalam bidang anatomi, Canon mendeskripsikan dengan akurat struktur mata, mekanisme kontraksi otot, fungsi organ-organ vital, dan sistem sirkulasi pulmoner. Ibnu Sina juga membahas hubungan antara kondisi psikologis dan penyakit fisik — sebuah pandangan holistik yang mendahului bidang kedokteran psikosomatik modern. Ia mendemonstrasikan diagnosis emosional melalui perubahan denyut nadi, sebuah teknik yang ia gunakan untuk mendeteksi 'penyakit cinta' pada seorang pangeran muda.",
+        "Legacy Ibnu Sina dalam sejarah sains sangatlah monumental: ia menjembatani tradisi medis Yunani-Romawi ke era Renaissance Eropa, memperkenalkan sistematisasi pengetahuan medis yang menjadi model bagi seluruh ensiklopedia kedokteran modern, dan mendemonstrasikan bahwa kedokteran adalah seni sekaligus sains yang harus didasarkan pada observasi klinis, eksperimen, dan logika deduktif."
+    ],
+    "playground_config": {
+        "type": "biological_sim",
+        "simulator": "TYPE_B",
+        "initial_variables": {
+            "body_temperature": 37.0,
+            "heart_rate": 72,
+            "infection_level": 0,
+            "treatment_potency": 50
+        },
+        "hud_messages": [
+            "Canon Diagnostics Lab Active",
+            "Adjust patient parameters",
+            "Observe humoral balance response"
+        ]
+    }
+}

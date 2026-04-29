@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORION | Research Exploration</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/orion-symbol-transparent.png">
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/canvas.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <header class="glass-nav">
+        <nav class="container">
+            <div class="logo-container">
+                <div class="logo">
+                    <span class="logo-text">ORION</span>
+                    <span class="tagline">Explore. Discover. Synthesize.</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Discover</a>
+                <a href="#">Archives</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="domains-section glass-card">
+            <h3>RESEARCH DOMAINS</h3>
+            <div class="scroll-wrapper">
+                <button id="prevBtn" class="nav-arrow left" aria-label="Scroll left">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <div class="domains-scroll-container">
+                    <button class="domain-btn active" data-filter="all">All Fields</button>
+                    <button class="domain-btn" data-filter="Quantum Physics">Quantum Physics</button>
+                    <button class="domain-btn" data-filter="Artificial Intelligence">Artificial Intelligence</button>
+                    <button class="domain-btn" data-filter="Biotechnology">Biotechnology</button>
+                    <button class="domain-btn" data-filter="Astrophysics">Astrophysics</button>
+                    <button class="domain-btn" data-filter="Psychology">Psychology</button>
+                    <button class="domain-btn" data-filter="Medicine">Medicine</button>
+                    <button class="domain-btn" data-filter="Humanities">Humanities</button>
+                    <button class="domain-btn" data-filter="Environmental Science">Environmental Science</button>
+                    <button class="domain-btn" data-filter="Sociology">Sociology</button>
+                    <button class="domain-btn" data-filter="Economics">Economics</button>
+                    <button class="domain-btn" data-filter="Marine Biology">Marine Biology</button>
+                    <button class="domain-btn" data-filter="Neuroscience">Neuroscience</button>
+                    <button class="domain-btn" data-filter="Robotics">Robotics</button>
+                    <button class="domain-btn" data-filter="Archaeology">Archaeology</button>
+                    <button class="domain-btn" data-filter="Linguistics">Linguistics</button>
+                    <button class="domain-btn" data-filter="Philosophy">Philosophy</button>
+                    <button class="domain-btn" data-filter="Architecture">Architecture</button>
+                    <button class="domain-btn" data-filter="Material Science">Material Science</button>
+                    <button class="domain-btn" data-filter="Cybersecurity">Cybersecurity</button>
+                </div>
+                <button id="nextBtn" class="nav-arrow right" aria-label="Scroll right">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            </div>
+        </section>
+
+        <section id="research-grid" class="cards-grid">
+            <!-- Cards will be injected by JavaScript -->
+            <div class="loading-state">Syncing with Central Repository...</div>
+        </section>
+    </main>
+
+    <!-- JavaScript Dependencies -->
+    <script src="js/canvas.js"></script>
+    <script src="js/index-ui.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.initBackgroundPaths) window.initBackgroundPaths();
+        });
+    </script>
+</body>
+</html>

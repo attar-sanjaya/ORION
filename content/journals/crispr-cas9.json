@@ -1,0 +1,30 @@
+{
+    "id": "crispr-cas9",
+    "title": "A Programmable Dual-RNA-Guided DNA Endonuclease: CRISPR-Cas9",
+    "authors": "Jennifer A. Doudna & Emmanuelle Charpentier (2012)",
+    "domain": "Biotechnology",
+    "doi_url": "https://doi.org/10.1126/science.1225829",
+    "content": [
+        "Pada 2012, Jennifer Doudna dan Emmanuelle Charpentier mempublikasikan penemuan revolusioner dalam jurnal Science: mereka mendemonstrasikan bahwa sistem imun bakteri CRISPR-Cas9 dapat diprogram ulang menjadi alat pengeditan genom presisi tinggi yang universal. Penemuan ini, yang menghasilkan Nobel Kimia 2020, mengubah biologi molekuler dan membuka era baru rekayasa genetik yang belum pernah dibayangkan.",
+        "CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) adalah sistem pertahanan adaptif bakteri yang telah berevolusi selama miliaran tahun untuk melawan infeksi virus (bakteriofag). Bakteri menyimpan fragmen DNA virus dalam array CRISPR sebagai 'memori imunologis', kemudian menggunakan protein Cas9 sebagai 'gunting molekuler' untuk memotong dan menghancurkan DNA virus yang cocok dengan fragmen tersimpan pada infeksi berikutnya.",
+        "Terobosan Doudna dan Charpentier adalah menunjukkan bahwa Cas9 hanya memerlukan satu molekul guide RNA (gRNA) sintetis pendek untuk diarahkan ke lokasi manapun dalam genom — dengan spesifisitas yang ditentukan oleh sekuens komplementer sepanjang 20 nukleotida. Dengan mendesain gRNA yang cocok dengan target genom yang diinginkan, peneliti dapat memotong DNA di lokasi yang tepat dan menyisipkan, menghapus, atau memodifikasi gen tertentu.",
+        "Keunggulan CRISPR-Cas9 dibanding teknologi pengeditan genom sebelumnya (ZFN dan TALEN) sangat signifikan: lebih murah (dari ribuan dolar menjadi puluhan dolar per eksperimen), lebih cepat (dari bulan menjadi hari), lebih sederhana (hanya perlu mendesain gRNA pendek), dan lebih versatile (dapat ditargetkan ke hampir semua sekuens genom). Demokratisasi ini memungkinkan ribuan laboratorium di seluruh dunia melakukan pengeditan genom.",
+        "Aplikasi CRISPR-Cas9 mencakup: terapi gen untuk penyakit genetik (sickle cell disease, beta-thalassemia), pengembangan tanaman tahan hama dan kekeringan, pembuatan model hewan untuk riset penyakit, eliminasi vektor penyakit (gene drive pada nyamuk malaria), dan bahkan potensi untuk menghidupkan kembali spesies punah melalui de-extinction. FDA AS telah menyetujui terapi gen berbasis CRISPR pertama (Casgevy) pada Desember 2023.",
+        "Seiring dengan potensinya yang luar biasa, CRISPR juga memunculkan pertanyaan etis yang mendalam — terutama setelah He Jiankui secara kontroversial mengedit gen bayi manusia pada 2018. Perdebatan tentang batas-batas pengeditan germline manusia, equity akses teknologi, dan risiko ekologis gene drive tetap menjadi tantangan etis terbesar yang dihadapi ilmu pengetahuan di abad ke-21."
+    ],
+    "playground_config": {
+        "type": "molecular_sim",
+        "simulator": "TYPE_B",
+        "initial_variables": {
+            "guide_rna_length": 20,
+            "target_specificity": 0.95,
+            "cut_efficiency": 0.7,
+            "repair_pathway": "NHEJ"
+        },
+        "hud_messages": [
+            "CRISPR Gene Editor Active",
+            "Design guide RNA sequence",
+            "Observe genome modification"
+        ]
+    }
+}

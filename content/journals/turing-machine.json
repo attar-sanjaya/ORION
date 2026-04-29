@@ -1,0 +1,30 @@
+{
+    "id": "turing-machine",
+    "title": "On Computable Numbers: The Turing Machine and Foundations of AI",
+    "authors": "Alan Mathison Turing (1912–1954)",
+    "domain": "Computer Science",
+    "doi_url": "https://doi.org/10.1112/plms/s2-42.1.230",
+    "content": [
+        "Makalah Alan Turing berjudul 'On Computable Numbers, with an Application to the Entscheidungsproblem' (1936) merupakan salah satu karya intelektual paling berpengaruh dalam sejarah umat manusia. Di dalamnya, Turing mendefinisikan konsep mesin komputasi universal abstrak — yang kini dikenal sebagai Turing Machine — yang mampu mensimulasikan logika algoritma apapun dan menjadi fondasi teoretis bagi seluruh ilmu komputer modern.",
+        "Mesin Turing adalah model komputasi sederhana namun sangat powerful: sebuah pita memori tak terbatas yang berisi simbol, sebuah head baca/tulis yang dapat bergerak kiri atau kanan, dan sebuah tabel transisi state yang menentukan aksi berdasarkan simbol yang sedang dibaca. Meskipun terlihat primitif, Turing membuktikan bahwa mesin ini mampu menghitung segala sesuatu yang secara prinsip dapat dihitung — tidak ada mesin yang lebih powerful secara komputasional.",
+        "Kontribusi lain yang sama pentingnya adalah bukti Turing tentang ketidaklengkapan komputasi: ia membuktikan bahwa Halting Problem — masalah untuk menentukan apakah suatu program akan berhenti atau berjalan selamanya — bersifat undecidable. Tidak ada algoritma yang dapat menyelesaikan masalah ini secara umum. Hasil ini memiliki implikasi mendalam untuk matematika, logika, dan batas-batas pengetahuan yang dapat dicapai melalui komputasi.",
+        "Selama Perang Dunia II, Turing memimpin tim pemecah kode di Bletchley Park yang berhasil mendekripsi mesin Enigma Jerman. Ia merancang mesin elektromekanis Bombe yang secara dramatis mempercepat pemecahan kode, diperkirakan memperpendek perang hingga dua tahun dan menyelamatkan jutaan nyawa. Pengalaman ini memperkuat visinya tentang mesin yang dapat memproses informasi secara otonom.",
+        "Pada 1950, Turing mempublikasikan makalah visioner 'Computing Machinery and Intelligence' yang memperkenalkan Turing Test — sebuah kriteria untuk menentukan apakah mesin dapat 'berpikir'. Ia mengajukan pertanyaan fundamental: jika sebuah mesin dapat menipu manusia dalam percakapan teks sehingga manusia tersebut tidak dapat membedakan apakah ia berkomunikasi dengan mesin atau manusia lain, apakah mesin tersebut dapat dikatakan cerdas?",
+        "Warisan Turing membentang dari fondasi teoretis ilmu komputer hingga kecerdasan buatan modern. Konsep Universal Turing Machine secara langsung menginspirasi arsitektur Von Neumann yang menjadi basis seluruh komputer digital modern. Setiap kali kita menggunakan smartphone, menjalankan algoritma machine learning, atau berinteraksi dengan AI — kita berada dalam domain yang pertama kali dipetakan secara formal oleh Alan Turing pada 1936."
+    ],
+    "playground_config": {
+        "type": "logic_sim",
+        "simulator": "TYPE_D",
+        "initial_variables": {
+            "tape_length": 20,
+            "head_position": 10,
+            "current_state": 0,
+            "speed": 5
+        },
+        "hud_messages": [
+            "Turing Machine Simulator Active",
+            "Program the state transitions",
+            "Observe computational execution"
+        ]
+    }
+}

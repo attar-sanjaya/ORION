@@ -1,0 +1,30 @@
+{
+    "id": "ibn-alhaytham-optics",
+    "title": "Kitab al-Manazir: The Book of Optics",
+    "authors": "Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham (c. 965–1040)",
+    "domain": "Optics",
+    "archive_link": "https://archive.org/details/opticae-thesaurus",
+    "content": [
+        "Ibn al-Haytham, yang di Barat dikenal sebagai Alhazen, menulis karya monumental Kitab al-Manazir (Book of Optics) dalam tujuh volume yang secara radikal mengubah pemahaman umat manusia tentang cahaya dan penglihatan. Karya ini ditulis selama ia berada di Kairo pada masa Kekhalifahan Fatimiyyah, dan diterjemahkan ke bahasa Latin pada abad ke-13 sebagai 'Opticae Thesaurus Alhazeni', mempengaruhi seluruh tradisi saintifik Eropa selama berabad-abad setelahnya.",
+        "Kontribusi paling revolusioner Ibn al-Haytham adalah pembalikkan total teori emisi (extramission theory) yang telah mendominasi filsafat alam selama seribu tahun sejak Euclid dan Ptolemy. Teori kuno tersebut menyatakan bahwa mata memancarkan sinar visual yang 'meraba' objek. Ibn al-Haytham secara definitif membuktikan bahwa sebaliknya: cahaya dari sumber eksternal (matahari, api) memantul dari objek dan memasuki mata, membentuk citra visual melalui pembiasan pada lensa kristalinus.",
+        "Dalam bidang optik geometris, ia merumuskan hukum pemantulan dengan presisi matematis dan melakukan eksperimen sistematik pertama tentang pembiasan cahaya saat melewati medium dengan densitas berbeda (udara ke air, udara ke kaca). Ia menjelaskan bagaimana sinar cahaya berubah arah berdasarkan sudut datang dan perbedaan densitas optis medium — pendekatan kuantitatif yang merupakan cikal bakal Hukum Snell yang baru diformulasikan secara penuh 600 tahun kemudian.",
+        "Ibn al-Haytham juga merupakan penemu camera obscura: ia mendemonstrasikan bahwa cahaya yang masuk melalui lubang kecil (pinhole) pada dinding gelap akan memproyeksikan citra terbalik dari pemandangan luar. Eksperimen ini menjadi bukti empiris bahwa cahaya merambat dalam garis lurus (rectilinear propagation). Prinsip camera obscura inilah yang kelak menjadi fondasi teknologi fotografi modern.",
+        "Metode ilmiah yang diterapkan Ibn al-Haytham dalam Kitab al-Manazir sangat maju untuk zamannya: ia secara eksplisit menolak argumen otoritas, menuntut verifikasi empiris melalui eksperimen terkontrol, dan menggunakan matematika sebagai bahasa pembuktian. Historian sains modern seperti David Lindberg dan Jim Al-Khalili menyebutnya sebagai 'Bapak Metode Ilmiah Modern' — sebuah gelar yang diperoleh jauh sebelum Francis Bacon dan René Descartes.",
+        "Warisan optik Ibn al-Haytham membentang tak terputus hingga era modern: dari desain lensa teleskop Galileo, teori gelombang cahaya Huygens, hingga serat optik fiber yang membawa internet global. Setiap kali kita menggunakan kamera, memakai kacamata, atau melihat melalui mikroskop — kita sedang menggunakan prinsip-prinsip yang pertama kali dirumuskan secara sistematis oleh seorang polymath dari Basra pada abad ke-11 Masehi."
+    ],
+    "playground_config": {
+        "type": "optics_lab",
+        "simulator": "TYPE_C",
+        "initial_variables": {
+            "light_angle": 45,
+            "refractive_index": 1.5,
+            "aperture_size": 5,
+            "medium_type": "glass"
+        },
+        "hud_messages": [
+            "Camera Obscura Lab Active",
+            "Adjust light angle and medium",
+            "Observe refraction and projection"
+        ]
+    }
+}

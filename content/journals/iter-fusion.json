@@ -1,0 +1,30 @@
+{
+    "id": "iter-fusion",
+    "title": "ITER: The Way to New Energy — Magnetic Confinement Nuclear Fusion",
+    "authors": "ITER Organization International Collaboration (2006–present)",
+    "domain": "Nuclear Physics",
+    "doi_url": "https://doi.org/10.1088/1741-4326/ac7d5c",
+    "content": [
+        "ITER (International Thermonuclear Experimental Reactor, juga berarti 'The Way' dalam bahasa Latin) merupakan proyek energi terbesar dan paling ambisius dalam sejarah umat manusia. Berlokasi di Cadarache, Prancis selatan, ITER adalah reaktor fusi nuklir eksperimental yang dirancang untuk membuktikan bahwa fusi nuklir — reaksi yang menyalakan Matahari dan bintang-bintang — dapat dikendalikan dan digunakan sebagai sumber energi bersih, aman, dan praktis tak terbatas di Bumi.",
+        "Prinsip kerja ITER didasarkan pada fusi dua isotop hidrogen: Deuterium (²H, berlimpah di air laut) dan Tritium (³H, diproduksi dari Lithium). Pada suhu plasma lebih dari 150 juta derajat Celsius — sepuluh kali lebih panas dari inti Matahari — inti atom deuterium dan tritium bergabung membentuk helium dan neutron, melepaskan energi sebesar 17.6 MeV per reaksi. Satu gram bahan bakar fusi menghasilkan energi setara dengan 8 ton minyak bumi.",
+        "Tantangan teknis utama fusi adalah confinement: bagaimana menahan plasma super-panas agar tidak menyentuh dinding reaktor. ITER menggunakan konfigurasi tokamak — ruang vakum berbentuk torus (donat) yang dikelilingi oleh magnet superkonduktor raksasa yang menciptakan medan magnetik 11.8 Tesla untuk mengurung plasma. Magnet niobium-tin superkonduktor ITER adalah yang terbesar dan terkuat yang pernah dibuat, didinginkan hingga -269°C menggunakan helium cair.",
+        "Target kinerja ITER adalah mencapai Q ≥ 10: menghasilkan 500 MW daya fusi dari hanya 50 MW daya pemanasan input — membuktikan net energy gain dari fusi magnetik untuk pertama kalinya. Pencapaian ini akan memvalidasi kelayakan fusi sebagai sumber energi dan membuka jalan menuju pembangkit listrik fusi komersial (DEMO) yang diproyeksikan beroperasi pada 2050-an.",
+        "ITER merupakan kolaborasi internasional terbesar yang pernah ada: 35 negara (EU, AS, Rusia, Cina, India, Jepang, Korea Selatan) menyumbang komponen-komponen yang diproduksi secara terdistribusi di seluruh dunia. Total biaya proyek diperkirakan mencapai lebih dari 20 miliar Euro, menjadikannya salah satu proyek sains paling mahal setelah International Space Station.",
+        "Jika berhasil, fusi nuklir menjanjikan solusi ultimate bagi krisis energi dan iklim global: bahan bakar praktis tak terbatas (deuterium dari air laut), tidak menghasilkan gas rumah kaca, tidak ada risiko meltdown (reaksi fusi berhenti secara alami jika terganggu), dan limbah radioaktif yang jauh lebih sedikit dan berumur pendek dibanding fisi nuklir. ITER bukan sekadar eksperimen fisika — ia merupakan taruhan peradaban manusia untuk masa depan energi yang berkelanjutan."
+    ],
+    "playground_config": {
+        "type": "plasma_sim",
+        "simulator": "TYPE_A",
+        "initial_variables": {
+            "plasma_temperature": 50,
+            "magnetic_field": 5.3,
+            "plasma_density": 1.0,
+            "confinement_time": 1.0
+        },
+        "hud_messages": [
+            "Tokamak Fusion Lab Active",
+            "Adjust plasma parameters",
+            "Achieve fusion ignition conditions"
+        ]
+    }
+}

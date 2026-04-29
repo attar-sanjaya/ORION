@@ -1,0 +1,30 @@
+{
+    "id": "einstein-relativity",
+    "title": "Die Grundlage der Allgemeinen Relativitätstheorie: General Relativity",
+    "authors": "Albert Einstein (1879–1955)",
+    "domain": "Theoretical Physics",
+    "doi_url": "https://doi.org/10.1002/andp.19163540702",
+    "content": [
+        "Teori Relativitas Umum (General Relativity), yang dipublikasikan Albert Einstein dalam jurnal Annalen der Physik pada 1916, merupakan revolusi terbesar dalam fisika sejak Newton. Teori ini menggantikan konsep gravitasi sebagai 'gaya yang bekerja pada jarak jauh' dengan pemahaman yang jauh lebih mendalam: gravitasi adalah manifestasi geometris dari kelengkungan ruang-waktu (spacetime curvature) yang disebabkan oleh kehadiran massa dan energi.",
+        "Persamaan medan Einstein, Gμν + Λgμν = (8πG/c⁴)Tμν, menghubungkan geometri ruang-waktu (dinyatakan oleh tensor Einstein Gμν) dengan distribusi massa-energi (tensor energi-momentum Tμν). Maknanya sangat radikal: materi memberitahu ruang-waktu bagaimana melengkung, dan ruang-waktu yang melengkung memberitahu materi bagaimana bergerak. Benda tidak 'ditarik' oleh gravitasi — mereka mengikuti jalur terpendek (geodesik) dalam geometri yang melengkung.",
+        "Konfirmasi dramatis pertama teori Einstein datang dari ekspedisi gerhana matahari 1919 yang dipimpin oleh Arthur Eddington. Pengamatan menunjukkan bahwa cahaya bintang yang melewati dekat Matahari mengalami pembelokan gravitasional (gravitational lensing) yang sesuai dengan prediksi Relativitas Umum — bukan prediksi Newton yang lebih kecil. Berita ini menjadikan Einstein selebritas global dalam semalam.",
+        "Relativitas Umum memprediksi eksistensi lubang hitam (black holes) — objek dengan kelengkungan ruang-waktu begitu ekstrem sehingga bahkan cahaya tidak dapat meloloskan diri dari horizon peristiwanya. Teori ini juga memprediksi gelombang gravitasi — riak dalam fabric ruang-waktu yang baru terdeteksi langsung oleh LIGO pada 2015, seabad setelah Einstein memprediksinya.",
+        "Dalam kosmologi, persamaan medan Einstein memberikan kerangka matematis untuk memahami evolusi alam semesta secara keseluruhan. Model Friedmann-Lemaitre-Robertson-Walker yang diturunkan dari persamaan Einstein memprediksi ekspansi alam semesta — yang dikonfirmasi oleh pengamatan Edwin Hubble pada 1929 — dan menjadi fondasi model Big Bang yang diterima secara universal.",
+        "Aplikasi praktis Relativitas Umum mencakup koreksi relativistik pada sistem GPS (tanpa koreksi ini, GPS akan memiliki kesalahan posisi 10 km per hari), pemahaman tentang evolusi bintang dan supernova, dan prediksi fenomena eksotis seperti time dilation gravitasional — di mana waktu berjalan lebih lambat di dekat massa besar. Teori Einstein tetap menjadi deskripsi gravitasi paling akurat yang dimiliki umat manusia."
+    ],
+    "playground_config": {
+        "type": "spacetime_sim",
+        "simulator": "TYPE_A",
+        "initial_variables": {
+            "central_mass": 1.0,
+            "spacetime_curvature": 0,
+            "test_particle_velocity": 0.5,
+            "observer_distance": 100
+        },
+        "hud_messages": [
+            "Spacetime Curvature Lab Active",
+            "Adjust mass to warp geometry",
+            "Observe geodesic deflection"
+        ]
+    }
+}

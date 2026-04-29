@@ -1,0 +1,30 @@
+{
+    "id": "davinci-fluids",
+    "title": "Codex Leicester: Studies on Fluid Dynamics and Water",
+    "authors": "Leonardo di ser Piero da Vinci (1452–1519)",
+    "domain": "Fluid Dynamics",
+    "archive_link": "https://archive.org/details/leonardodavincis00leon",
+    "content": [
+        "Leonardo da Vinci, polimatik jenius dari era Renaissance Italia, mendedikasikan sebagian besar karirnya untuk mempelajari perilaku air dan fluida dengan ketelitian observasional yang melampaui zamannya. Dalam Codex Leicester (c. 1506–1510) — salah satu dari sekitar 30 notebook ilmiah yang bertahan — ia mendokumentasikan studi mendalam tentang aliran air, vortex, erosi, gelombang, dan turbulensi melalui ratusan sketsa dan catatan yang menakjubkan.",
+        "Da Vinci mengamati dan menggambarkan dengan presisi fenomena yang baru secara formal dipelajari oleh mekanika fluida modern empat abad kemudian. Ia mendokumentasikan pola aliran turbulen dalam air yang mengalir melewati rintangan, menggambarkan vortex cascade (aliran berputar yang semakin mengecil), dan bahkan mengilustrasikan fenomena yang kini dikenal sebagai instabilitas Kelvin-Helmholtz pada batas antara dua fluida yang bergerak dengan kecepatan berbeda.",
+        "Kontribusi paling signifikan da Vinci dalam dinamika fluida adalah perumusan prinsip kontinuitas aliran (continuity principle): dalam saluran tertutup, kecepatan fluida meningkat ketika luas penampang menyempit, dan sebaliknya. Prinsip yang ia ekspresikan sebagai 'sungai yang sama memiliki kecepatan lebih tinggi di tempat yang lebih sempit' secara esensial identik dengan persamaan kontinuitas A₁v₁ = A₂v₂ yang kemudian diformulasikan secara matematis oleh Daniel Bernoulli pada 1738.",
+        "Da Vinci juga mempelajari fenomena kapilaritas, tegangan permukaan, dan perilaku gelombang air dengan detail yang menakjubkan. Ia mengamati bahwa gelombang air pada dasarnya adalah perpindahan energi, bukan materi — sebuah insight fundamental yang mendahului teori gelombang modern. Sketsa-sketsanya tentang pola interferensi gelombang melingkar menunjukkan pemahaman intuitif tentang prinsip superposisi.",
+        "Dalam konteks rekayasa, da Vinci merancang dan membangun berbagai mesin hidraulik: pompa air, kanal navigasi dengan sistem pintu air (locks), dan bahkan konsep awal turbin air. Desainnya untuk pengalihan Sungai Arno — meskipun tidak pernah terealisasi sepenuhnya — mendemonstrasikan pemahaman mendalam tentang geodinamika fluvial dan rekayasa sipil hidrologis.",
+        "Warisan da Vinci dalam ilmu fluida baru sepenuhnya diapresiasi pada abad ke-20, ketika para fisikawan menemukan bahwa sketsa-sketsa turbulensinya secara akurat menangkap struktur multi-skala aliran turbulen yang baru berhasil diformalkan oleh Kolmogorov pada 1941. Ia mewakili paradigma saintis-seniman yang ideal: menggabungkan observasi visual tajam, eksperimen hands-on, dan dokumentasi sistematis dalam pencarian pemahaman tentang dunia natural."
+    ],
+    "playground_config": {
+        "type": "fluid_sim",
+        "simulator": "TYPE_C",
+        "initial_variables": {
+            "flow_velocity": 5,
+            "channel_width": 100,
+            "viscosity": 0.5,
+            "obstacle_count": 3
+        },
+        "hud_messages": [
+            "Da Vinci Fluid Dynamics Lab Active",
+            "Adjust flow parameters",
+            "Observe vortex formation"
+        ]
+    }
+}

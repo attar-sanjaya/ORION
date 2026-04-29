@@ -1,0 +1,30 @@
+{
+    "id": "archimedes-buoyancy",
+    "title": "On Floating Bodies: The Principle of Buoyancy",
+    "authors": "Archimedes of Syracuse (c. 287–212 BC)",
+    "domain": "Classical Mechanics",
+    "archive_link": "https://archive.org/details/worksofarchimede00markup",
+    "content": [
+        "Archimedes dari Sirakusa, salah satu matematikawan dan insinyur terhebat dalam sejarah peradaban, merumuskan hukum dasar hidrostatika yang kini dikenal sebagai Prinsip Archimedes. Dinyatakan dalam risalah klasiknya 'On Floating Bodies' (Peri ton Ochoumenon), prinsip ini menyatakan bahwa setiap benda yang terendam seluruhnya atau sebagian dalam fluida akan mengalami gaya apung (buoyant force) yang arahnya vertikal ke atas dan besarnya sama persis dengan berat fluida yang dipindahkan oleh volume benda yang terendam tersebut.",
+        "Menurut catatan legendaris dari Vitruvius, penemuan ini terjadi ketika Raja Hiero II dari Sirakusa meminta Archimedes untuk memverifikasi kemurnian mahkota emas tanpa merusaknya. Saat memasuki bak mandi dan mengamati kenaikan permukaan air, Archimedes menyadari bahwa volume air yang terdorong naik setara dengan volume tubuhnya yang terendam. Eureka! — serunya, menyadari bahwa metode ini dapat digunakan untuk menghitung densitas mahkota tanpa perlu meleburnya.",
+        "Secara matematis, gaya apung Fb dinyatakan sebagai Fb = ρf × V × g, di mana ρf adalah densitas fluida (kg/m³), V adalah volume fluida yang dipindahkan (m³), dan g adalah percepatan gravitasi (m/s²). Sebuah benda akan mengapung jika densitas totalnya lebih kecil dari densitas fluida, melayang jika sama, dan tenggelam jika lebih besar. Prinsip sederhana namun fundamental ini menjadi fondasi seluruh ilmu hidrostatika dan desain kapal selama lebih dari dua milenium.",
+        "Dalam konteks teknik kelautan modern, Prinsip Archimedes masih menjadi basis kalkulasi stabilitas kapal, desain kapal selam, dan platform pengeboran lepas pantai. Perhitungan displacement tonnage seluruh armada angkatan laut dunia menggunakan prinsip yang identik dengan yang dirumuskan Archimedes 2300 tahun silam — sebuah bukti keabadian fisika fundamental.",
+        "Archimedes juga menyelidiki kondisi kesetimbangan benda terapung dengan berbagai bentuk geometri, termasuk paraboloid revolusi, yang ia buktikan secara matematis dalam 'On Floating Bodies, Book II'. Analisis stabilitas rotasional ini — apakah benda terapung akan kembali tegak setelah dimiringkan — merupakan cikal bakal konsep metacentric height yang digunakan dalam naval architecture kontemporer.",
+        "Warisan intelektual Archimedes melampaui batas disiplin ilmu: ia menghubungkan observasi empiris dengan pembuktian matematis deduktif secara elegan, sebuah metodologi yang menjadi fondasi metode ilmiah modern. Dari kapal tanker raksasa hingga balon udara, dari fisika atmosfer hingga astrofisika bintang neutron — prinsip hidrostatisnya tetap relevan dan tak tergantikan."
+    ],
+    "playground_config": {
+        "type": "mechanical_lab",
+        "simulator": "TYPE_C",
+        "initial_variables": {
+            "fluid_density": 1000,
+            "object_density": 500,
+            "object_volume": 0.01,
+            "gravity": 9.81
+        },
+        "hud_messages": [
+            "Archimedes Buoyancy Lab Active",
+            "Adjust object density and volume",
+            "Observe buoyant force response"
+        ]
+    }
+}

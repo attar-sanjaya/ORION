@@ -1,0 +1,30 @@
+{
+    "id": "eht-blackhole",
+    "title": "First M87 Event Horizon Telescope Results: The Shadow of a Black Hole",
+    "authors": "The Event Horizon Telescope Collaboration (2019)",
+    "domain": "Astrophysics",
+    "doi_url": "https://doi.org/10.3847/2041-8213/ab0ec7",
+    "content": [
+        "Pada 10 April 2019, kolaborasi Event Horizon Telescope (EHT) mengungkap gambar langsung pertama dari lubang hitam supermasif — sebuah pencapaian observasional yang telah dianggap mustahil selama beberapa dekade. Objek yang dicitrakan adalah M87*, lubang hitam di pusat galaksi eliptis raksasa Messier 87, berjarak 55 juta tahun cahaya dari Bumi, dengan massa 6.5 miliar kali massa Matahari.",
+        "EHT bukan satu teleskop tunggal, melainkan jaringan interferometri global yang terdiri dari delapan observatorium radio yang tersebar di seluruh dunia — dari Hawaii hingga Antarktika, dari Spanyol hingga Chile. Menggunakan teknik Very Long Baseline Interferometry (VLBI), jaringan ini secara efektif menciptakan teleskop virtual berdiameter sama dengan planet Bumi, memberikan resolusi angular sekitar 20 microarcseconds — cukup tajam untuk membaca koran di New York dari Paris.",
+        "Gambar ikonik yang dihasilkan menunjukkan cincin cahaya asimetris (photon ring) yang mengelilingi bayangan gelap sentral (shadow). Cincin ini adalah emisi radiasi sinkrotron dari plasma ultra-panas yang berputar dengan kecepatan relativistik di sekitar lubang hitam. Asimetri kecerahan — sisi selatan lebih terang dari sisi utara — disebabkan oleh efek Doppler relativistik: plasma yang bergerak menuju pengamat tampak lebih terang.",
+        "Bayangan gelap di pusat cincin bukan event horizon itu sendiri, melainkan proyeksi photon sphere — orbit sirkular terakhir di mana foton masih dapat mengorbit lubang hitam sebelum tertangkap. Ukuran bayangan (sekitar 42 microarcseconds) konsisten dengan prediksi Relativitas Umum Einstein untuk lubang hitam Kerr bermassa 6.5 miliar matahari yang berotasi, memberikan konfirmasi terkuat dari teori gravitasi di rejim medan kuat.",
+        "Pengolahan data EHT sendiri merupakan pencapaian komputasional yang luar biasa: lebih dari 5 petabyte data mentah dari semua stasiun harus dikalibrasi, dikorelasikan, dan direkonstruksi menjadi gambar menggunakan algoritma imaging canggih. Data tidak dapat ditransmisikan melalui internet karena volumenya — hard disk fisik dari setiap observatorium harus dikirimkan secara fisik ke pusat korelasi di MIT Haystack dan Max Planck Institute.",
+        "Pencapaian EHT memiliki implikasi mendalam: ia memberikan bukti visual langsung paling kuat untuk eksistensi event horizon, mengkonfirmasi prediksi Relativitas Umum di rejim gravitasi paling ekstrem, dan membuka era baru astrofisika observasional lubang hitam. Gambar lubang hitam M87* telah menjadi ikon sains modern — simbol dari kemampuan umat manusia untuk mengamati dan memahami fenomena kosmis yang paling misterius."
+    ],
+    "playground_config": {
+        "type": "spacetime_sim",
+        "simulator": "TYPE_A",
+        "initial_variables": {
+            "black_hole_mass": 0,
+            "accretion_rate": 0.5,
+            "viewing_angle": 17,
+            "spin_parameter": 0.9
+        },
+        "hud_messages": [
+            "EHT VLBI Network Active",
+            "Target: M87* Galactic Core",
+            "Adjust mass and spin"
+        ]
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "id": "jwst-deepspace",
+    "title": "JWST Advanced Deep Extragalactic Survey: Observing the First Light",
+    "authors": "JADES Collaboration / NASA, ESA, CSA (2022–present)",
+    "domain": "Astrophysics",
+    "doi_url": "https://doi.org/10.3847/2041-8213/ac9b22",
+    "content": [
+        "James Webb Space Telescope (JWST), yang diluncurkan pada 25 Desember 2021 dan mulai beroperasi ilmiah pada Juli 2022, merupakan observatorium antariksa paling canggih dan mahal ($10 miliar) yang pernah dibangun umat manusia. Dengan cermin primer segmental berdiameter 6.5 meter berlapis emas dan instrumen inframerah ultra-sensitif yang beroperasi pada suhu -233°C, JWST dirancang untuk melihat lebih jauh — dan lebih jauh ke masa lalu — daripada teleskop manapun sebelumnya.",
+        "JWST mengorbit di titik Lagrange L2, 1.5 juta kilometer dari Bumi (4 kali jarak Bumi-Bulan), di mana ia selamanya membelakangi Matahari, Bumi, dan Bulan. Sunshield lima lapis seukuran lapangan tenis melindungi instrumen dari radiasi termal, memungkinkan deteksi foton inframerah yang sangat redup dari galaksi-galaksi paling jauh dan tertua di alam semesta — cahaya yang telah menempuh perjalanan selama lebih dari 13 miliar tahun.",
+        "Program JADES (JWST Advanced Deep Extragalactic Survey) telah mengidentifikasi galaksi-galaksi yang terbentuk hanya 300-400 juta tahun setelah Big Bang — era cosmic dawn ketika bintang-bintang dan galaksi pertama mulai terbentuk dari kegelapan primordial. Galaksi JADES-GS-z14-0, dikonfirmasi pada 2024 dengan redshift z=14.32, merupakan objek terjauh yang pernah diobservasi — cahayanya dipancarkan ketika alam semesta baru berusia 290 juta tahun.",
+        "Penemuan JWST telah menantang model kosmologi standar: galaksi-galaksi di alam semesta awal tampak lebih masif, lebih terang, dan lebih terstruktur dari yang diprediksi. Beberapa galaksi pada z>10 menunjukkan massa stellar yang seharusnya memerlukan waktu lebih lama untuk terakumulasi menurut model hierarki standar, memaksa revisi pemahaman tentang efisiensi pembentukan bintang di era awal kosmis.",
+        "Selain kosmologi deep-field, JWST juga merevolusi ilmu planet: observasi atmosfer exoplanet TRAPPIST-1 system menggunakan spektroskopi transmisi telah mendeteksi tanda-tangan molekuler CO₂, H₂O, dan bahkan dimethyl sulfide (potensi biosignature) pada planet-planet berbatu di zona layak huni. JWST juga mengungkap detail belum pernah dilihat tentang atmosfer Saturnus, cincin Jupiter, dan komposisi asteroid di sabuk Kuiper.",
+        "JWST dirancang untuk beroperasi minimal 10 tahun (dengan cadangan bahan bakar untuk 20+ tahun), selama periode mana ia akan terus mengungkap misteri alam semesta awal, formasi bintang dan planet, atmosfer exoplanet, dan fenomena kosmis lainnya. Setiap rilis data JWST menghasilkan penemuan-penemuan yang mengubah pemahaman fundamental kita tentang alam semesta — menjadikannya instrument ilmiah paling produktif dalam sejarah astronomi."
+    ],
+    "playground_config": {
+        "type": "telescope_sim",
+        "simulator": "TYPE_A",
+        "initial_variables": {
+            "redshift": 0,
+            "wavelength": 2.0,
+            "exposure_time": 10,
+            "field_of_view": 2.2
+        },
+        "hud_messages": [
+            "JWST Deep Field Viewer Active",
+            "Adjust observation parameters",
+            "Scan cosmic deep field"
+        ]
+    }
+}

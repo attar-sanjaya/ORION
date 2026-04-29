@@ -1,0 +1,30 @@
+{
+    "id": "quantum-computing",
+    "title": "Polynomial-Time Algorithms for Prime Factorization: Shor's Algorithm",
+    "authors": "Peter W. Shor (1994)",
+    "domain": "Quantum Physics",
+    "doi_url": "https://doi.org/10.1137/S0097539795293172",
+    "content": [
+        "Pada 1994, matematikawan Peter Shor dari Bell Labs mempublikasikan algoritma yang mengguncang dunia kriptografi dan komputasi: sebuah algoritma kuantum yang dapat memfaktorkan bilangan bulat besar dalam waktu polinomial — tugas yang memerlukan waktu eksponensial pada komputer klasik. Shor's Algorithm membuktikan bahwa komputer kuantum bukan hanya curiosity akademis, melainkan ancaman eksistensial bagi seluruh infrastruktur keamanan digital modern.",
+        "Kekuatan Shor's Algorithm berasal dari eksploitasi dua fenomena kuantum fundamental: superposisi (qubit dapat berada dalam keadaan 0 dan 1 secara simultan) dan entanglement (qubit-qubit yang berkorelasi secara kuantum). Dengan memanfaatkan Quantum Fourier Transform, algoritma ini dapat menemukan periode fungsi modular secara efisien — yang secara matematis ekuivalen dengan menemukan faktor prima dari bilangan besar.",
+        "Implikasi kriptografis sangat serius: seluruh sistem enkripsi RSA dan kriptografi kunci publik yang melindungi perbankan online, komunikasi militer, dan infrastruktur internet global bergantung pada asumsi bahwa faktorisasi bilangan besar secara komputasional tidak layak (infeasible). Komputer kuantum dengan cukup qubit yang stabil — diperkirakan sekitar 4000 qubit logis — secara teoretis dapat memecahkan enkripsi RSA-2048 dalam hitungan jam.",
+        "Status terkini teknologi quantum computing menunjukkan kemajuan pesat namun masih menghadapi tantangan fundamental: quantum decoherence (kehilangan keadaan kuantum karena interaksi lingkungan), error rates yang tinggi, dan kebutuhan akan quantum error correction yang memerlukan overhead qubit sangat besar. IBM Condor (2023) memiliki 1121 qubit, namun sebagian besar masih berupa qubit fisik noisy yang belum mencapai fault-tolerant quantum computing.",
+        "Menanggapi ancaman kuantum, NIST (National Institute of Standards and Technology) telah memfinalisasi standar kriptografi post-quantum pada 2024 — algoritma enkripsi baru yang diyakini aman terhadap serangan komputer kuantum. Transisi dari kriptografi klasik ke post-quantum merupakan salah satu migrasi infrastruktur digital terbesar dalam sejarah, mempengaruhi setiap aspek keamanan siber global.",
+        "Di luar kriptografi, komputasi kuantum menjanjikan revolusi dalam simulasi molekuler (desain obat dan material baru), optimisasi (logistik, keuangan, AI), dan pemecahan masalah yang secara fundamental tak terjangkau oleh komputer klasik. Quantum supremacy — demonstrasi bahwa komputer kuantum dapat menyelesaikan tugas yang mustahil bagi superkomputer klasik — telah diklaim oleh Google Sycamore (2019) dan dikonfirmasi oleh eksperimen-eksperimen berikutnya."
+    ],
+    "playground_config": {
+        "type": "quantum_sim",
+        "simulator": "TYPE_A",
+        "initial_variables": {
+            "qubit_count": 4,
+            "decoherence_rate": 0.1,
+            "gate_fidelity": 0.99,
+            "target_number": 15
+        },
+        "hud_messages": [
+            "Quantum Circuit Simulator Active",
+            "Adjust qubit parameters",
+            "Observe quantum factorization"
+        ]
+    }
+}

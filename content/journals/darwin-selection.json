@@ -1,0 +1,30 @@
+{
+    "id": "darwin-selection",
+    "title": "On the Origin of Species: Theory of Natural Selection",
+    "authors": "Charles Robert Darwin (1809–1882)",
+    "domain": "Evolutionary Biology",
+    "archive_link": "https://archive.org/details/originofspecies00darw",
+    "content": [
+        "On the Origin of Species by Means of Natural Selection (1859) karya Charles Darwin merupakan salah satu publikasi ilmiah paling transformatif dalam sejarah peradaban. Buku ini memperkenalkan teori evolusi melalui seleksi alam yang secara fundamental mengubah pemahaman manusia tentang asal-usul dan keragaman kehidupan di Bumi, menggantikan paradigma kreasionisme statis dengan model evolusi dinamis berbasis bukti empiris.",
+        "Teori seleksi alam Darwin didasarkan pada empat observasi fundamental: pertama, variasi sifat terjadi secara alami di antara individu dalam populasi; kedua, banyak variasi tersebut bersifat heritabel (diwariskan); ketiga, sumber daya lingkungan terbatas sehingga terjadi persaingan untuk bertahan hidup; keempat, individu dengan variasi yang lebih adaptif terhadap lingkungannya memiliki probabilitas lebih tinggi untuk bertahan hidup dan bereproduksi (survival of the fittest).",
+        "Bukti yang dikumpulkan Darwin selama pelayaran HMS Beagle (1831–1836) sangat menentukan. Observasinya terhadap variasi paruh burung finch di Kepulauan Galapagos menunjukkan bagaimana spesies beradaptasi terhadap ceruk ekologis spesifik. Setiap pulau memiliki spesies finch dengan bentuk paruh yang berbeda — disesuaikan dengan sumber makanan yang tersedia — meskipun semua berasal dari nenek moyang yang sama.",
+        "Konsep seleksi alam Darwin secara elegan menjelaskan bagaimana kompleksitas biologis dapat muncul secara bertahap tanpa desain terencana: mutasi acak menghasilkan variasi, tekanan lingkungan 'memilih' variasi yang menguntungkan, dan akumulasi perubahan kecil selama jutaan generasi menghasilkan spesies baru yang secara radikal berbeda dari nenek moyangnya — sebuah proses yang kini dikenal sebagai makroevolusi.",
+        "Meskipun Darwin tidak mengetahui mekanisme hereditas (Mendel baru mempublikasikan hasil kerjanya pada 1866 dan baru ditemukan kembali pada 1900), teorinya terbukti sangat robust dan telah dikonfirmasi oleh genetika modern, biologi molekuler, paleontologi, dan genomik komparatif. Sintesis modern (neo-Darwinisme) mengintegrasikan seleksi alam Darwin dengan genetika Mendelian dan genetika populasi.",
+        "Dampak teori evolusi Darwin melampaui batas biologi: ia mempengaruhi psikologi evolusioner, ekonomi, sosiologi, dan filsafat. Konsep bahwa seluruh kehidupan di Bumi — dari bakteri hingga manusia — saling terhubung melalui pohon kehidupan universal dan berbagi nenek moyang yang sama (LUCA), tetap menjadi salah satu insight paling profound dan unifying dalam seluruh sejarah sains."
+    ],
+    "playground_config": {
+        "type": "biological_sim",
+        "simulator": "TYPE_B",
+        "initial_variables": {
+            "mutation_rate": 0.01,
+            "population_size": 100,
+            "selection_pressure": 0.5,
+            "generations": 0
+        },
+        "hud_messages": [
+            "Natural Selection Lab Active",
+            "Adjust evolutionary parameters",
+            "Observe population adaptation"
+        ]
+    }
+}

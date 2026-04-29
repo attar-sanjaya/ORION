@@ -1,0 +1,30 @@
+{
+    "id": "curie-radioactivity",
+    "title": "Recherches sur les Substances Radioactives: Discovery of Radioactivity",
+    "authors": "Marie Sklodowska Curie (1867–1934)",
+    "domain": "Nuclear Physics",
+    "doi_url": "https://doi.org/10.1098/rspl.1899.0063",
+    "content": [
+        "Marie Curie, fisikawan dan kimiawan kelahiran Polandia yang menjadi warga Prancis, meraih prestasi yang belum pernah dicapai siapapun sebelumnya: memenangkan dua Hadiah Nobel dalam dua bidang berbeda — Fisika (1903, bersama Pierre Curie dan Henri Becquerel) untuk riset tentang radiasi, dan Kimia (1911) untuk penemuan unsur Polonium dan Radium. Karyanya secara fundamental mengubah pemahaman manusia tentang struktur atom.",
+        "Penemuan radioaktivitas oleh Curie bermula dari investigasinya terhadap fenomena yang pertama kali diamati oleh Henri Becquerel pada 1896 — bahwa garam uranium memancarkan 'sinar misterius' yang dapat mengekspos pelat fotografis. Marie Curie secara sistematis menguji seluruh unsur yang diketahui dan menemukan bahwa thorium juga memancarkan radiasi serupa. Ia menciptakan istilah 'radioaktivitas' untuk mendeskripsikan fenomena ini.",
+        "Melalui proses pemurnian yang sangat melelahkan — mengolah berton-ton bijih pitchblende dalam gudang yang bocor — Marie dan Pierre Curie berhasil mengisolasi dua unsur radioaktif baru: Polonium (dinamai untuk negara kelahiran Marie) dan Radium. Aktivitas radioaktif Radium terbukti jutaan kali lebih kuat dari Uranium, memancarkan radiasi alfa, beta, dan gamma yang intens hingga bercahaya dalam gelap.",
+        "Kontribusi konseptual terbesar Curie adalah demonstrasi bahwa radioaktivitas merupakan properti intrinsik atom itu sendiri — bukan hasil reaksi kimia atau pengaruh eksternal. Penemuan ini secara langsung menghancurkan model atom Dalton yang menyatakan bahwa atom adalah partikel yang tak dapat dipecah dan tak dapat diubah, membuka jalan bagi model atom Rutherford dan fisika nuklir modern.",
+        "Penelitian Curie juga meletakkan fondasi untuk pengembangan radioterapi dalam pengobatan kanker. Selama Perang Dunia I, ia mengembangkan unit rontgen portabel (petites Curies) yang ia bawa sendiri ke garis depan untuk membantu ahli bedah menemukan peluru dan pecahan bom dalam tubuh tentara yang terluka — sebuah kontribusi kemanusiaan yang sering diabaikan.",
+        "Tragisnya, paparan radiasi selama bertahun-tahun tanpa perlindungan yang memadai akhirnya merenggut nyawa Marie Curie pada 1934 akibat anemia aplastik. Notebook laboratoriumnya hingga kini masih terlalu radioaktif untuk ditangani tanpa perlindungan khusus dan disimpan dalam kotak berlapis timah di Perpustakaan Nasional Prancis — sebuah testament fisik terhadap pengorbanan luar biasa dalam pencarian pengetahuan."
+    ],
+    "playground_config": {
+        "type": "particle_sim",
+        "simulator": "TYPE_B",
+        "initial_variables": {
+            "sample_mass": 1.0,
+            "half_life": 1600,
+            "radiation_type": "alpha",
+            "time_elapsed": 0
+        },
+        "hud_messages": [
+            "Radioactive Decay Lab Active",
+            "Adjust isotope parameters",
+            "Observe particle emission"
+        ]
+    }
+}

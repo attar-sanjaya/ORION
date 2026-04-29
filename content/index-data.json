@@ -1,0 +1,162 @@
+[
+    {
+        "id": "archimedes-buoyancy",
+        "title": "On Floating Bodies: The Principle of Buoyancy",
+        "domain": "Classical Mechanics",
+        "category": "Ancient / Classical",
+        "tldr": "Hukum Archimedes tentang gaya apung: setiap benda yang terendam dalam fluida mengalami gaya angkat ke atas yang sama dengan berat fluida yang dipindahkan.",
+        "doi_link": "https://archive.org/details/worksofarchimede00markup"
+    },
+    {
+        "id": "ibn-alhaytham-optics",
+        "title": "Kitab al-Manazir: The Book of Optics",
+        "domain": "Optics",
+        "category": "Ancient / Classical",
+        "tldr": "Ibn al-Haytham merevolusi optik dengan membuktikan bahwa cahaya merambat lurus dan mata menerima, bukan memancarkan, sinar cahaya — dasar camera obscura.",
+        "doi_link": "https://archive.org/details/opticae-thesaurus"
+    },
+    {
+        "id": "ibnu-sina-canon",
+        "title": "Al-Qanun fi al-Tibb (The Canon of Medicine)",
+        "domain": "Medicine",
+        "category": "Ancient / Classical",
+        "tldr": "Ensiklopedia medis paling berpengaruh dalam sejarah oleh Ibnu Sina: sistematisasi diagnosis, farmakologi, dan anatomi yang menjadi standar selama 600 tahun.",
+        "doi_link": "https://archive.org/details/AvicennaCanonOfMedicine"
+    },
+    {
+        "id": "galileo-kinematics",
+        "title": "Discorsi e Dimostrazioni Matematiche: Kinematics of Falling Bodies",
+        "domain": "Classical Mechanics",
+        "category": "Ancient / Classical",
+        "tldr": "Galileo membuktikan bahwa semua benda jatuh dengan percepatan seragam terlepas dari massanya — menghancurkan dogma Aristoteles yang bertahan 2000 tahun.",
+        "doi_link": "https://archive.org/details/dialoguesconcern00markup"
+    },
+    {
+        "id": "davinci-fluids",
+        "title": "Codex Leicester: Studies on Fluid Dynamics and Water",
+        "domain": "Fluid Dynamics",
+        "category": "Ancient / Classical",
+        "tldr": "Leonardo da Vinci mengamati dan mendokumentasikan hukum-hukum aliran fluida, vortex, dan turbulensi air — 400 tahun sebelum sains modern memformulasikannya.",
+        "doi_link": "https://archive.org/details/leonardodavincis00leon"
+    },
+    {
+        "id": "newton-gravitation",
+        "title": "Philosophiæ Naturalis Principia Mathematica: Universal Gravitation",
+        "domain": "Classical Mechanics",
+        "category": "Modern / Enlightenment",
+        "tldr": "Isaac Newton merumuskan hukum gravitasi universal — setiap massa menarik massa lain dengan gaya berbanding lurus massa dan berbanding terbalik kuadrat jarak.",
+        "doi_link": "https://archive.org/details/principiamathema00newt"
+    },
+    {
+        "id": "darwin-selection",
+        "title": "On the Origin of Species: Theory of Natural Selection",
+        "domain": "Evolutionary Biology",
+        "category": "Modern / Enlightenment",
+        "tldr": "Charles Darwin mengungkap mekanisme evolusi melalui seleksi alam: organisme dengan sifat adaptif lebih mampu bertahan hidup dan mewariskan gen mereka.",
+        "doi_link": "https://archive.org/details/originofspecies00darw"
+    },
+    {
+        "id": "curie-radioactivity",
+        "title": "Recherches sur les Substances Radioactives: Discovery of Radioactivity",
+        "domain": "Nuclear Physics",
+        "category": "Modern / Enlightenment",
+        "tldr": "Marie Curie menemukan radioaktivitas intrinsik unsur Polonium dan Radium — membuktikan bahwa atom bukanlah unit terkecil dan tak terpecahkan.",
+        "doi_link": "https://doi.org/10.1098/rspl.1899.0063"
+    },
+    {
+        "id": "einstein-relativity",
+        "title": "Die Grundlage der Allgemeinen Relativitätstheorie: General Relativity",
+        "domain": "Theoretical Physics",
+        "category": "Modern / Enlightenment",
+        "tldr": "Albert Einstein merevolusi pemahaman gravitasi: massa melengkungkan ruang-waktu, dan benda bergerak mengikuti geodesik dalam geometri melengkung tersebut.",
+        "doi_link": "https://doi.org/10.1002/andp.19163540702"
+    },
+    {
+        "id": "tesla-wireless",
+        "title": "The Transmission of Electrical Energy Without Wires",
+        "domain": "Electrical Engineering",
+        "category": "Modern / Enlightenment",
+        "tldr": "Nikola Tesla memimpikan dan menguji transmisi energi listrik tanpa kabel melalui resonansi elektromagnetik — fondasi teknologi wireless modern.",
+        "doi_link": "https://archive.org/details/electrical-experimenter-1919-05"
+    },
+    {
+        "id": "turing-machine",
+        "title": "On Computable Numbers: The Turing Machine and Foundations of AI",
+        "domain": "Computer Science",
+        "category": "Post-Modern / Contemporary",
+        "tldr": "Alan Turing mendefinisikan konsep mesin universal abstrak yang mampu menghitung apa saja yang dapat dihitung — fondasi seluruh ilmu komputer dan AI.",
+        "doi_link": "https://doi.org/10.1112/plms/s2-42.1.230"
+    },
+    {
+        "id": "watson-crick-dna",
+        "title": "Molecular Structure of Nucleic Acids: DNA Double Helix",
+        "domain": "Molecular Biology",
+        "category": "Post-Modern / Contemporary",
+        "tldr": "Watson dan Crick mengungkap struktur heliks ganda DNA — cetak biru genetis kehidupan yang tersusun dari pasangan basa Adenin-Timin dan Guanin-Sitosin.",
+        "doi_link": "https://doi.org/10.1038/171737a0"
+    },
+    {
+        "id": "hawking-radiation",
+        "title": "Particle Creation by Black Holes: Hawking Radiation",
+        "domain": "Theoretical Physics",
+        "category": "Post-Modern / Contemporary",
+        "tldr": "Stephen Hawking membuktikan secara teoretis bahwa lubang hitam tidaklah benar-benar hitam — mereka memancarkan radiasi kuantum dan secara perlahan menguap.",
+        "doi_link": "https://doi.org/10.1007/BF02345020"
+    },
+    {
+        "id": "eht-blackhole",
+        "title": "First M87 Event Horizon Telescope Results: The Shadow of a Black Hole",
+        "domain": "Astrophysics",
+        "category": "Post-Modern / Contemporary",
+        "tldr": "Bukti visual pertama keberadaan Event Horizon dari lubang hitam supermasif M87* — berukuran 6.5 miliar massa matahari di jantung galaksi Messier 87.",
+        "doi_link": "https://doi.org/10.3847/2041-8213/ab0ec7"
+    },
+    {
+        "id": "crispr-cas9",
+        "title": "A Programmable Dual-RNA-Guided DNA Endonuclease: CRISPR-Cas9",
+        "domain": "Biotechnology",
+        "category": "Post-Modern / Contemporary",
+        "tldr": "CRISPR-Cas9 adalah gunting molekuler revolusioner yang memungkinkan pengeditan genom presisi tinggi — membuka era baru rekayasa genetik dan terapi gen.",
+        "doi_link": "https://doi.org/10.1126/science.1225829"
+    },
+    {
+        "id": "quantum-computing",
+        "title": "Polynomial-Time Algorithms for Prime Factorization: Shor's Algorithm",
+        "domain": "Quantum Physics",
+        "category": "Future / Emerging",
+        "tldr": "Algoritma Shor membuktikan bahwa komputer kuantum dapat memfaktorkan bilangan besar secara eksponensial lebih cepat — mengancam seluruh sistem kriptografi modern.",
+        "doi_link": "https://doi.org/10.1137/S0097539795293172"
+    },
+    {
+        "id": "neuralink-bci",
+        "title": "An Integrated Brain-Machine Interface Platform: Neuralink",
+        "domain": "Neuroscience",
+        "category": "Future / Emerging",
+        "tldr": "Neuralink mengembangkan antarmuka otak-mesin ultrapresisi dengan ribuan elektroda tipis yang dapat membaca dan menulis sinyal neural secara real-time.",
+        "doi_link": "https://doi.org/10.1088/1741-2552/ab7f3a"
+    },
+    {
+        "id": "iter-fusion",
+        "title": "ITER: The Way to New Energy — Magnetic Confinement Nuclear Fusion",
+        "domain": "Nuclear Physics",
+        "category": "Future / Emerging",
+        "tldr": "Proyek ITER bertujuan membuktikan kelayakan fusi nuklir sebagai sumber energi bersih tak terbatas — meniru reaksi yang menyalakan matahari di Bumi.",
+        "doi_link": "https://doi.org/10.1088/1741-4326/ac7d5c"
+    },
+    {
+        "id": "graphene-material",
+        "title": "Electric Field Effect in Atomically Thin Carbon Films: Graphene",
+        "domain": "Material Science",
+        "category": "Future / Emerging",
+        "tldr": "Graphene adalah material satu atom karbon: 200x lebih kuat dari baja, konduktor sempurna, transparan, dan fleksibel — material ajaib abad ke-21.",
+        "doi_link": "https://doi.org/10.1126/science.1102896"
+    },
+    {
+        "id": "jwst-deepspace",
+        "title": "JWST Advanced Deep Extragalactic Survey: Observing the First Light",
+        "domain": "Astrophysics",
+        "category": "Future / Emerging",
+        "tldr": "James Webb Space Telescope mengamati cahaya pertama alam semesta dari 13.4 miliar tahun lalu — mengungkap galaksi-galaksi yang terbentuk hanya 300 juta tahun setelah Big Bang.",
+        "doi_link": "https://doi.org/10.3847/2041-8213/ac9b22"
+    }
+]

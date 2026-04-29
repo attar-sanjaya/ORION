@@ -1,0 +1,31 @@
+{
+    "id": "galileo-kinematics",
+    "title": "Discorsi e Dimostrazioni Matematiche: Kinematics of Falling Bodies",
+    "authors": "Galileo Galilei (1564–1642)",
+    "domain": "Classical Mechanics",
+    "archive_link": "https://archive.org/details/dialoguesconcern00markup",
+    "content": [
+        "Galileo Galilei, yang dijuluki 'Bapak Fisika Modern' dan 'Bapak Sains Modern', secara fundamental mengubah pemahaman manusia tentang gerak benda melalui serangkaian eksperimen brilian yang diuraikan dalam karyanya 'Discorsi e Dimostrazioni Matematiche intorno a due Nuove Scienze' (1638). Karya ini menghancurkan dogma fisika Aristotelian yang telah mendominasi selama dua milenium — bahwa benda berat jatuh lebih cepat dari benda ringan.",
+        "Menggunakan bidang miring (inclined plane) untuk memperlambat jatuh bebas hingga dapat diukur dengan akurat menggunakan jam air, Galileo membuktikan bahwa jarak tempuh benda yang jatuh dari keadaan diam sebanding dengan kuadrat waktu (s = ½gt²). Ia mendemonstrasikan bahwa percepatan gravitasi bersifat seragam dan konstan — tidak bergantung pada massa, ukuran, atau komposisi material benda.",
+        "Kontribusi monumental Galileo lainnya adalah konsep inersia: sebuah benda yang bergerak di permukaan tanpa gesekan akan terus bergerak selamanya dengan kecepatan konstan tanpa memerlukan gaya penggerak. Prinsip ini secara langsung bertentangan dengan fisika Aristoteles yang menyatakan bahwa gaya konstan diperlukan untuk menjaga gerakan konstan, dan kemudian menjadi Hukum Pertama Newton tentang gerak.",
+        "Eksperimen legendaris dari Menara Miring Pisa — meskipun keakuratan historisnya diperdebatkan — merepresentasikan esensi metodologi Galileo: pengujian hipotesis melalui eksperimen langsung, bukan melalui argumen filosofis atau otoritas teks kuno. Ia menjatuhkan dua bola dengan massa berbeda secara simultan dan mengamati bahwa keduanya mendarat hampir bersamaan, mengecualikan resistansi udara.",
+        "Galileo juga merumuskan prinsip superposisi gerak: gerak proyektil dapat diuraikan menjadi komponen horizontal (gerak seragam) dan vertikal (gerak dipercepat) yang independen satu sama lain. Ia membuktikan bahwa lintasan proyektil membentuk parabola — sebuah penemuan yang merevolusi balistik militer dan menjadi fondasi mekanika Newton.",
+        "Warisan Galileo melampaui penemuan spesifik: ia menetapkan matematika sebagai bahasa alam semesta ('Il libro della natura e scritto in lingua matematica') dan metode eksperimental sebagai hakim tertinggi kebenaran ilmiah. Pendekatan kuantitatifnya terhadap fenomena alam menandai lahirnya fisika modern sebagai disiplin yang terpisah dari filsafat alam spekulatif."
+    ],
+    "playground_config": {
+        "type": "mechanical_lab",
+        "simulator": "TYPE_C",
+        "initial_variables": {
+            "mass_a": 1.0,
+            "mass_b": 10.0,
+            "drop_height": 50,
+            "gravity": 9.81,
+            "air_resistance": 0
+        },
+        "hud_messages": [
+            "Galileo Kinematics Lab Active",
+            "Adjust masses and air resistance",
+            "Compare fall times"
+        ]
+    }
+}
